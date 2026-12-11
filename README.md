@@ -1,8 +1,8 @@
 # Hi, I'm Hasmi Roohy 👋
 
-**Computer Science Undergraduate | Full-Stack Developer | AI Application Developer**
+**Computer Science Undergraduate | Full-Stack Developer | AI & ML Enthusiast**
 
-I build web applications that combine backend engineering, intuitive interfaces and applied AI. My interests include API design, workflow automation, semantic search and retrieval-grounded LLM applications.
+I'm a Computer Science undergraduate and full-stack developer with a keen interest in Artificial Intelligence and Machine Learning. I enjoy building intelligent applications that combine AI and full-stack development to solve real-world problems.
 
 📍 India · Open to software engineering internships and entry-level developer roles
 
