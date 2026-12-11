@@ -12,7 +12,7 @@ I'm a Computer Science undergraduate and full-stack developer with a keen intere
 
 | Project | What it does | Technologies |
 | --- | --- | --- |
-| **Linkly** (private repository) | Visual workflow automation platform inspired by Zapier, with event-driven execution and third-party integrations. | Next.js, TypeScript, Prisma, Inngest |
+| [**Linkly — Workflow Automation Platform**](https://github.com/hasmi-roohy/Linkly) | Visual workflow automation platform inspired by Zapier, with event-driven execution and third-party integrations. | Next.js, TypeScript, Prisma, Inngest |
 | [**ApplyWise — AI Resume Analyzer & Job Matcher**](https://github.com/hasmi-roohy/Resume-analyzer-career-coach) | AI-powered ATS-readiness analysis, skill-gap detection, personalized resume coaching and semantic job matching using HNSW vector indexing. | React, FastAPI, PostgreSQL, pgvector, MiniLM, Groq |
 | [**Self-Driving Car Perception System**](https://github.com/hasmi-roohy/self-driving-car) · [Video demo](https://github.com/hasmi-roohy/self-driving-car/releases/tag/v1.0.0) | Computer vision prototype that combines road-video object detection, lane segmentation and CNN-based steering angle prediction. | Python, YOLOv8, NVIDIA DAVE-2, TensorFlow, Keras, OpenCV |
 | [**Outpass Management System**](https://github.com/hasmi-roohy/outpass-system) | Role-based college outpass workflows with parent email approvals, gate face verification, administrative dashboards and scheduled status updates. | React, Node.js, Express, MongoDB, FastAPI, DeepFace |
